@@ -2,7 +2,7 @@
 
 ## Contact
 
-email: kaoplo@pawz.hu
+email: contact@pawz.hu
 
 phone: email me
 
